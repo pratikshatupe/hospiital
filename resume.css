@@ -1,0 +1,151 @@
+/* ---------- PAGE RESET ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; background: #f2f4f7; font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color:#222; }
+a { color: #1f3c88; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- PAGE & CARD ---------- */
+.page { padding: 28px 40px; display: flex; justify-content: center; }
+.resume {
+  width: 760px; /* similar to screenshot */
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(16,24,40,0.06);
+  padding-bottom: 18px;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 26px;
+  align-items: flex-start;
+}
+
+.header-left { max-width: 60%; }
+.fullname {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f1724;
+  margin-bottom: 4px;
+}
+.subtitle {
+  font-size: 12px;
+  color: #475569;
+  margin-bottom: 6px;
+}
+.pdf-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #1f3c88;
+}
+
+/* right contact */
+.header-right { text-align: right; font-size: 12px; color: #475569; }
+.header-right a { color: #1f3c88; }
+
+/* ---------- SECTION (light bar + inner) ---------- */
+.section {
+  margin: 10px 24px; /* spacing between sections */
+  background: transparent;
+}
+
+/* decorative thin blue bar similar to screenshot */
+.section > .section-bar,
+.section > .section-title {
+  display: block;
+  background: #e6f0fb;
+  color: #1f436f;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 2px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  text-align: center;
+  letter-spacing: 0.6px;
+}
+
+/* content inner area */
+.section-inner {
+  background: transparent;
+  padding: 6px 8px 0 8px;
+}
+
+/* override default p margins to avoid gaps */
+.section-inner p,
+.section-inner ul,
+.section-inner div {
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- SKILLS TAGS ---------- */
+.skills-row {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.tag {
+  display: inline-block;
+  background: #f1f7ff;
+  border: 1px solid #d7e9ff;
+  color: #0b3b6b;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 12px;
+}
+
+/* ---------- BULLETS ---------- */
+.bullet {
+  margin-top: 8px;
+  margin-left: 18px;
+  padding-left: 0;
+  list-style-type: disc;
+  color: #374151;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.bullet li { margin-bottom: 6px; }
+
+/* ---------- PROJECTS: title + duration ---------- */
+.project { margin-bottom: 10px; }
+.project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.project-head strong { font-size: 13px; color: #0f1724; }
+.project-duration { font-size: 12px; color: #475569; }
+
+/* tech line */
+.techline { margin-top: 6px; font-size: 12px; color: #475569; }
+
+/* ---------- EDUCATION LAYOUT ---------- */
+.education-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 6px;
+}
+.edu-left { width: calc(100% - 90px); } /* leave space for years column */
+.edu-right { width: 70px; text-align: right; font-size: 12px; color: #475569; }
+.edu-item { margin-bottom: 10px; }
+.edu-title { font-weight: 700; font-size: 13px; color: #0f1724; margin-bottom: 2px; }
+.edu-sub { font-size: 12px; color: #475569; margin-bottom: 2px; }
+.edu-grade { font-size: 12px; color: #475569; }
+
+/* ---------- ADDITIONAL ---------- */
+.section .section-inner p { font-size: 13px; color: #374151; line-height: 1.5; }
+
+/* ---------- FOOTER small space ---------- */
+.resume::after { content: ""; display: block; height: 6px; }
+
+/* ---------- PRINT / MOBILE TWEAKS ---------- */
+@media (max-width: 700px) {
+  .resume { width: 100%; margin: 0 10px; }
+  .header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .header-right { text-align: left; }
+  .education-grid { flex-direction: column; }
+  .edu-right { width: auto; text-align: left; margin-top: 6px; }
+}
